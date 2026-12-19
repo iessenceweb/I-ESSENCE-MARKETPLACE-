@@ -183,7 +183,7 @@ export default function Home() {
           </div>
         </div>
         <div className="mx-auto mt-10 max-w-7xl border-t border-white/10 pt-6 text-xs text-stone-600">
-          © {new Date().getFullYear()} I ESSENCE. All rights reserved.
+          © 2026 I ESSENCE. All rights reserved.
         </div>
       </footer>
     </main>
